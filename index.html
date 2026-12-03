@@ -20,7 +20,7 @@
         </div>
 
         <div class="acciones">
-            <button onclick="mejor_marca(atletas)" id="btn-mayor">Mejor marca personal</button>
+            <button onclick="actualizar_marca(atletas)" id="btn-mayor">Actualizar marca personal</button>
             <button onclick="contar_inscritos(atletas)" id="btn-total">Total de atletas</button>
             <button onclick="total_estadisticas(atletas)" id="btn-estadisticas">Total de estadisticas</button>
         </div>
@@ -42,12 +42,12 @@
     <table id="tabla-atletas">
         <thead>
             <tr>
-                <th onclick="ordenar('dorsal', atletas)">Dorsal</th>
-                <th onclick="ordenar('nombre', atletas)">Nombre</th>
-                <th onclick="ordenar('categoria', atletas)">Categoría</th>
-                <th onclick="ordenar('especialidad', atletas)">Especialidad</th>
-                <th onclick="ordenar('edad', atletas)">Edad</th>
-                <th onclick="ordenar('mejor_marca', atletas)">Mejor marca (Segundos)</th>
+                <th>Dorsal</th>
+                <th onclick="ordenar(atletas)">Nombre</th>
+                <th>Categoría</th>
+                <th>Especialidad</th>
+                <th>Edad</th>
+                <th>Mejor marca (Segundos)</th>
             </tr>
         </thead>
         <tbody id="cuerpo-tabla-atletas">
